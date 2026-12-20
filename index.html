@@ -71,6 +71,7 @@ main > section[id] { scroll-margin-top: 0; }
 @media (min-width: 1280px) { .hero--triptych h1 { font-size: clamp(42px, 3.75vw - 6px, 48px); line-height: 1.08; } }
 @media (min-width: 1024px) and (max-width: 1279px) { .hero--triptych h1 { font-size: 42px; line-height: 1.08; } }
 :root { --t-h2: clamp(30px, 1.143vw + 25.54px, 42px); }
+.hero__cta .btn + .btn { margin-top: var(--s-3); }
 .hero__note { font-size: var(--t-small); color: var(--muted); margin-top: var(--s-3); }
 .hero__note b { font-weight: 600; } .st-ok { color: var(--p-success); } .st-wip { color: var(--p-warning); }
 .hero__icon { display: none; width: 72px; height: 72px; border-radius: 16px; margin-bottom: var(--s-5); box-shadow: 0 1px 2px rgb(0 0 0 / .08), 0 12px 28px -14px rgb(0 0 0 / .35); }
@@ -474,7 +475,8 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
       </div>
       <div class="span-3 start-10 hero__cta">
         <a class="btn btn--primary" href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">Xem prototype Figma</a>
-        <p class="hero__note">Prototype Figma <b class="st-ok">đã có</b>. Android <b class="st-wip">đang làm</b>.</p>
+        <a class="btn btn--secondary" href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest/download/LockIn.apk">Tải APK Android</a>
+        <p class="hero__note">Prototype Figma <b class="st-ok">đã có</b>. Android <b class="st-ok">đã có bản APK</b>.</p>
       </div>
     </div></div>
   </section>
@@ -603,11 +605,13 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
             <span class="prog__ic"><img src="assets/icons/behance.svg" loading="lazy" alt="" width="40" height="7"></span>
             <h3>Behance</h3>
             <p class="badge-s badge-s--ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11l3 3L22 4"/></svg>Đã xong</p>
+            <a class="link" href="https://www.behance.net/gallery/258989129/LockIn-Mobile-App-UIUX-Case-Study" target="_blank" rel="noopener">Xem case study</a>
           </li>
-          <li class="prog__s is-wip">
+          <li class="prog__s is-done">
             <span class="prog__ic"><img src="assets/icons/android.svg" loading="lazy" alt="" width="40" height="23"></span>
             <h3>Android</h3>
-            <p class="badge-s badge-s--wip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Đang làm</p>
+            <p class="badge-s badge-s--ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11l3 3L22 4"/></svg>Đã có</p>
+            <a class="link" href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest" target="_blank" rel="noopener">Tải APK</a>
           </li>
         </ol>
         </div>
@@ -633,7 +637,7 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
     <div class="closing__cta close--type">
       <div class="section-head">
         <h2 id="close-h">Bấm thử LockIn trên Figma</h2>
-        <p>Mở bằng trình duyệt, không cần cài ứng dụng.</p>
+        <p>Mở bằng trình duyệt, không cần cài ứng dụng. Có máy Android thì <a href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest/download/LockIn.apk">tải APK</a> để dùng thật.</p>
       </div>
       <a class="btn btn--primary btn--xl" href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">Xem prototype Figma</a>
     </div>
@@ -649,6 +653,9 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
         <div class="span-3 start-10 footer__col"><h3>Liên kết</h3><ul>
           <li><a href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">Prototype Figma</a></li>
           <li><a href="https://www.figma.com/design/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=1020-20317" target="_blank" rel="noopener">File thiết kế</a></li>
+          <li><a href="https://www.behance.net/gallery/258989129/LockIn-Mobile-App-UIUX-Case-Study" target="_blank" rel="noopener">Case study Behance</a></li>
+          <li><a href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest" target="_blank" rel="noopener">Tải APK Android</a></li>
+          <li><a href="https://github.com/Lockin-4everyung/Lockin-FE" target="_blank" rel="noopener">Mã nguồn app (GitHub)</a></li>
           <li><a href="https://github.com/Lockin-4everyung/lockin-landing-page" target="_blank" rel="noopener">Mã nguồn trang (GitHub)</a></li>
         </ul></div>
       </div>

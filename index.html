@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>LockIn: ứng dụng hẹn cùng học cho sinh viên</title>
-<meta name="description" content="Hẹn giờ học với 1–3 bạn quen, LockIn gửi email mời từng bạn. Đến giờ, mỗi người tự điểm danh; hết giờ, mỗi người tự báo kết quả. Bấm thử prototype trên Figma.">
+<meta name="description" content="Hẹn giờ học với 1–3 bạn quen, LockIn gửi email mời từng bạn. Đến giờ, mỗi người tự điểm danh; hết giờ, mỗi người tự báo kết quả. Tải APK Android v1.0.0 miễn phí.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="LockIn: ứng dụng hẹn cùng học cho sinh viên">
-<meta property="og:description" content="Hẹn giờ học với 1–3 bạn quen. Đến giờ, mỗi người tự điểm danh. Bấm thử prototype trên Figma.">
+<meta property="og:description" content="Hẹn giờ học với 1–3 bạn quen. Đến giờ, mỗi người tự điểm danh. Đã phát hành bản APK Android v1.0.0.">
 <meta property="og:url" content="https://lockin-4everyung.github.io/lockin-landing-page/">
 <meta property="og:image" content="https://lockin-4everyung.github.io/lockin-landing-page/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -422,6 +422,24 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
   .cal__tag { grid-column: 3; margin-top: -6px; }
 }
 @media (max-width: 639px) { .footer__col a { min-height: 44px; } }
+/* section 5b: Android v1.0.0 installation guide & feedback channel */
+.install-grid { display: grid; gap: var(--s-5); align-items: start; }
+@media (min-width: 1024px) { .install-grid { grid-template-columns: 7fr 5fr; gap: var(--s-7); } }
+.install-steps { list-style: none; margin: 0; padding: 0; background: var(--p-surface); border-radius: var(--r-lg); padding: 0 var(--s-6); counter-reset: ins; }
+.install-steps li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: var(--s-4); align-items: start; padding: var(--s-5) 0; border-top: 1px solid var(--p-line); }
+.install-steps li:first-child { border-top: 0; }
+.install-steps li::before { counter-increment: ins; content: counter(ins); width: 36px; height: 36px; border-radius: 50%; background: var(--p-accent-soft); color: var(--p-accent); display: grid; place-items: center; font: 600 16px/1 var(--font-display); }
+.install-steps h3 { font: 600 var(--t-card)/1.3 var(--font-display); margin-bottom: 4px; }
+.install-steps p { color: var(--p-muted); font-size: 16px; }
+.feedback-card { background: var(--p-surface); border-radius: var(--r-lg); padding: var(--s-6); display: grid; gap: var(--s-4); align-content: start; }
+.feedback-card h3 { font: 600 22px/1.25 var(--font-display); letter-spacing: -0.01em; }
+.feedback-card p { color: var(--p-muted); font-size: 16px; }
+.feedback-meta { display: flex; flex-wrap: wrap; gap: 8px; }
+.feedback-pill { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 999px; background: var(--p-accent-soft); color: var(--p-accent); font: 600 13px/1 var(--font-text); }
+.feedback-actions { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-2); }
+.feedback-note { font-size: 14px; color: var(--p-muted); padding-top: var(--s-3); border-top: 1px solid var(--p-line); }
+#cai-dat { background: #FFFFFF; }
+#cai-dat { --p-surface: #F5F5F7; }
 </style>
 
 <script>document.documentElement.classList.add('nav-js');document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -444,10 +462,11 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
       <div class="nav__item"><a class="nav__link" href="#khac-biet">Khác biệt</a></div>
       <div class="nav__item"><a class="nav__link" href="#tinh-nang">Tính năng</a></div>
       <div class="nav__item"><a class="nav__link" href="#anh-man">Ảnh màn hình</a></div>
+      <div class="nav__item"><a class="nav__link" href="#cai-dat">Cài đặt &amp; Góp ý</a></div>
       <div class="nav__item"><a class="nav__link" href="#trang-thai">Trạng thái</a></div>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--primary" href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">Xem prototype Figma</a>
+      <a class="btn btn--primary" href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest/download/LockIn.apk">Tải APK v1.0.0</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Mục lục">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><span class="nav__toggle-label">Mục lục</span>
@@ -474,9 +493,9 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
         </div>
       </div>
       <div class="span-3 start-10 hero__cta">
-        <a class="btn btn--primary" href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">Xem prototype Figma</a>
-        <a class="btn btn--secondary" href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest/download/LockIn.apk">Tải APK Android</a>
-        <p class="hero__note">Prototype Figma <b class="st-ok">đã có</b>. Android <b class="st-ok">đã có bản APK</b>.</p>
+        <a class="btn btn--primary" href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest/download/LockIn.apk">Tải APK Android (v1.0.0)</a>
+        <a class="btn btn--secondary" href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">Xem prototype Figma</a>
+        <p class="hero__note">Android 13+ (API 33) <b class="st-ok">đã phát hành v1.0.0</b>. <a href="#cai-dat">Xem hướng dẫn cài đặt</a>.</p>
       </div>
     </div></div>
   </section>
@@ -559,7 +578,7 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
       <div class="group">
         <ol class="steps" start="3">
           <li class="step">
-            <div><p class="step__time"><time>19:45</time></p><h3>Khóa máy vẫn thấy giờ</h3><p>Ba bạn đã điểm danh. Live Activity đếm giờ ngay trên màn khóa iOS.</p></div>
+            <div><p class="step__time"><time>19:45</time></p><h3>Theo dõi tiến độ buổi học</h3><p>Ba bạn đã điểm danh. Đồng hồ đếm ngược hiển thị thời gian còn lại cùng tiến độ nhóm (Live Activity trên màn khóa có trong thiết kế iOS).</p></div>
             <a class="shot" href="assets/screens/06-live-activity@2x.png" aria-label="Xem lớn: Live Activity trên màn khóa" target="_blank" rel="noopener"><img src="assets/screens/06-live-activity.png" srcset="assets/screens/06-live-activity-sm.png 220w, assets/screens/06-live-activity.png 440w" sizes="(max-width: 767px) 120px, 260px" width="440" height="956" loading="lazy" alt="Màn khóa 19:45 với Live Activity: còn 1:15:00, 3/3 đã điểm danh, thanh tiến độ 19:30 đến 21:00."></a>
           </li>
           <li class="step">
@@ -590,10 +609,61 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
     </div>
   </section>
 
+  <section class="section" id="cai-dat" aria-labelledby="cai-dat-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="cai-dat-h">Cài đặt Android &amp; Gửi phản hồi</h2>
+        <p>Tương thích Android 13 (API Level 33) trở lên. Cài trực tiếp bằng file APK chính thức từ GitHub Releases.</p>
+      </div>
+      <div class="install-grid">
+        <ol class="install-steps">
+          <li>
+            <div>
+              <h3>Tải file LockIn.apk (v1.0.0)</h3>
+              <p>Bấm nút <strong>Tải APK Android</strong> ở đầu trang hoặc tại <a href="https://github.com/Lockin-4everyung/Lockin-FE/releases/tag/v1.0.0" target="_blank" rel="noopener">GitHub Releases v1.0.0</a> trên điện thoại Android.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Cho phép cài đặt từ nguồn không xác định</h3>
+              <p>Mở file <code>LockIn.apk</code> vừa tải. Nếu Android hỏi quyền cài đặt từ trình duyệt/Tệp, chọn <strong>Cài đặt → Cho phép từ nguồn này</strong> rồi bấm <strong>Cài đặt</strong>.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Đăng nhập nhanh bằng Email OTP</h3>
+              <p>Mở ứng dụng LockIn, nhập địa chỉ email của bạn và nhập mã xác nhận 6 số gửi về hộp thư (không cần tạo mật khẩu). Lưu ý: lần đầu kết nối máy chủ Render có thể chờ 15–30 giây.</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3>Bật thông báo nhắc giờ &amp; bắt đầu hẹn học</h3>
+              <p>Cho phép quyền <strong>Thông báo (Notifications)</strong> để máy nhắc trước buổi học 10 phút. Tạo buổi đầu tiên và mời 1–3 bạn qua email hoặc chia sẻ link mời.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="feedback-card">
+          <div class="feedback-meta">
+            <span class="feedback-pill">Phiên bản v1.0.0</span>
+            <span class="feedback-pill">Android 13+ (API 33)</span>
+            <span class="feedback-pill">Miễn phí</span>
+          </div>
+          <h3>Trải nghiệm của bạn giúp LockIn tốt hơn</h3>
+          <p>Gặp lỗi khi đăng nhập, nhận email mời, điểm danh hoặc có góp ý về giao diện? Hãy gửi phản hồi trực tiếp cho nhóm phát triển.</p>
+          <div class="feedback-actions">
+            <a class="btn btn--primary" href="https://docs.google.com/forms/d/e/1FAIpQLSeymKfYuWzOMaqU557EviiTlY2Ij6vxWmzIYd8Z4J3fXWtKWQ/viewform" target="_blank" rel="noopener">Điền phiếu khảo sát (Google Form)</a>
+            <a class="btn btn--secondary" href="https://github.com/Lockin-4everyung/Lockin-FE/issues/new" target="_blank" rel="noopener">Báo lỗi trên GitHub</a>
+          </div>
+          <p class="feedback-note">Tham gia đánh giá người dùng (User Testing)? Sau khi cài đặt và dùng thử APK v1.0.0, hãy điền <a href="https://docs.google.com/forms/d/e/1FAIpQLSeymKfYuWzOMaqU557EviiTlY2Ij6vxWmzIYd8Z4J3fXWtKWQ/viewform" target="_blank" rel="noopener">phiếu khảo sát trải nghiệm LockIn</a> (mất 2–3 phút, hoàn toàn ẩn danh).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="trang-thai" aria-labelledby="trang-thai-h">
     <div class="wrap grid split">
         <div class="span-6 group">
-        <div class="section-head"><h2 id="trang-thai-h">Prototype và tiến độ</h2></div>
+        <div class="section-head"><h2 id="trang-thai-h">Phát hành và tiến độ</h2></div>
         <ol class="prog">
           <li class="prog__s is-done">
             <span class="prog__ic"><img src="assets/icons/figma.svg" loading="lazy" alt="" width="27" height="40"></span>
@@ -609,9 +679,9 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
           </li>
           <li class="prog__s is-done">
             <span class="prog__ic"><img src="assets/icons/android.svg" loading="lazy" alt="" width="40" height="23"></span>
-            <h3>Android</h3>
-            <p class="badge-s badge-s--ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11l3 3L22 4"/></svg>Đã có</p>
-            <a class="link" href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest" target="_blank" rel="noopener">Tải APK</a>
+            <h3>Android v1.0.0</h3>
+            <p class="badge-s badge-s--ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11l3 3L22 4"/></svg>Đã phát hành</p>
+            <a class="link" href="https://github.com/Lockin-4everyung/Lockin-FE/releases/tag/v1.0.0" target="_blank" rel="noopener">Tải APK v1.0.0</a>
           </li>
         </ol>
         </div>
@@ -636,10 +706,10 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
   <div class="wrap">
     <div class="closing__cta close--type">
       <div class="section-head">
-        <h2 id="close-h">Bấm thử LockIn trên Figma</h2>
-        <p>Mở bằng trình duyệt, không cần cài ứng dụng. Có máy Android thì <a href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest/download/LockIn.apk">tải APK</a> để dùng thật.</p>
+        <h2 id="close-h">Tải LockIn v1.0.0 cho Android</h2>
+        <p>Cài đặt trực tiếp bằng file APK trên Android 13+. Không có máy Android? Bạn vẫn có thể <a href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">bấm thử prototype trên Figma</a>.</p>
       </div>
-      <a class="btn btn--primary btn--xl" href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">Xem prototype Figma</a>
+      <a class="btn btn--primary btn--xl" href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest/download/LockIn.apk">Tải APK Android (v1.0.0)</a>
     </div>
     <div class="closing__links">
       <div class="grid">
@@ -648,13 +718,14 @@ html:not([data-motion="off"]) .btn--soon:hover, html:not([data-motion="off"]) .b
           <p class="footer__lede">Hẹn cùng học với 1–3 bạn quen.</p>
         </div>
         <div class="span-3 start-6 footer__col footer__col--two"><h3>Trang</h3><ul>
-          <li><a href="#van-de">Vấn đề</a></li><li><a href="#khac-biet">Khác biệt</a></li><li><a href="#tinh-nang">Tính năng</a></li><li><a href="#anh-man">Ảnh màn hình</a></li><li><a href="#trang-thai">Trạng thái</a></li>
+          <li><a href="#van-de">Vấn đề</a></li><li><a href="#khac-biet">Khác biệt</a></li><li><a href="#tinh-nang">Tính năng</a></li><li><a href="#anh-man">Ảnh màn hình</a></li><li><a href="#cai-dat">Cài đặt &amp; Góp ý</a></li><li><a href="#trang-thai">Trạng thái</a></li>
         </ul></div>
         <div class="span-3 start-10 footer__col"><h3>Liên kết</h3><ul>
+          <li><a href="https://github.com/Lockin-4everyung/Lockin-FE/releases/tag/v1.0.0" target="_blank" rel="noopener">Tải APK Android v1.0.0</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeymKfYuWzOMaqU557EviiTlY2Ij6vxWmzIYd8Z4J3fXWtKWQ/viewform" target="_blank" rel="noopener">Khảo sát người dùng (Google Form)</a></li>
+          <li><a href="https://github.com/Lockin-4everyung/Lockin-FE/issues/new" target="_blank" rel="noopener">Báo lỗi (GitHub Issues)</a></li>
           <li><a href="https://www.figma.com/proto/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=25-563&amp;starting-point-node-id=25%3A563&amp;page-id=7%3A3&amp;scaling=scale-down" target="_blank" rel="noopener">Prototype Figma</a></li>
-          <li><a href="https://www.figma.com/design/7Vm0iAHHDj2LtIL7AGjpC7/LockIn_MobileApp?node-id=1020-20317" target="_blank" rel="noopener">File thiết kế</a></li>
           <li><a href="https://www.behance.net/gallery/258989129/LockIn-Mobile-App-UIUX-Case-Study" target="_blank" rel="noopener">Case study Behance</a></li>
-          <li><a href="https://github.com/Lockin-4everyung/Lockin-FE/releases/latest" target="_blank" rel="noopener">Tải APK Android</a></li>
           <li><a href="https://github.com/Lockin-4everyung/Lockin-FE" target="_blank" rel="noopener">Mã nguồn app (GitHub)</a></li>
           <li><a href="https://github.com/Lockin-4everyung/lockin-landing-page" target="_blank" rel="noopener">Mã nguồn trang (GitHub)</a></li>
         </ul></div>
